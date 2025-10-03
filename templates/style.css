@@ -1,0 +1,254 @@
+/* ===================== General Styles ===================== */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #3498db;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* ===================== Container ===================== */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ===================== Header / Topbar ===================== */
+.topbar {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 0;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h1 a {
+    color: white;
+}
+
+.topbar nav a {
+    color: white;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+/* ===================== Footer ===================== */
+.footer {
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+/* ===================== Buttons ===================== */
+button, .btn, input[type="submit"] {
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn:hover, input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* ===================== Forms ===================== */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"],
+select,
+textarea {
+    padding: 10px;
+    margin: 8px 0 20px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* ===================== Flash Messages ===================== */
+.flash-area {
+    margin-bottom: 20px;
+}
+
+.flash {
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.flash.success {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.flash.error {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* ===================== Quiz List (Home Page) ===================== */
+.quiz-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.quiz-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.quiz-item:hover {
+    background-color: #f1f1f1;
+}
+
+.quiz-title {
+    font-weight: bold;
+}
+
+.quiz-meta {
+    font-size: 14px;
+    color: #555;
+}
+
+.quiz-action .btn {
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+/* ===================== Quiz & Questions ===================== */
+.card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.question-block {
+    margin-bottom: 20px;
+}
+
+.qtext {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.question-block label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* ===================== Result Page ===================== */
+.result-item {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+}
+
+.correct {
+    color: #27ae60;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.wrong {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.result-score {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: #27ae60;
+}
+
+.result-message {
+    font-size: 18px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* ===================== Teacher Upload Page ===================== */
+.upload-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.upload-container input[type="file"] {
+    padding: 5px;
+    margin-bottom: 15px;
+}
+
+/* ===================== Table / CSV Preview ===================== */
+pre {
+    background-color: #f4f7f8;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+    font-size: 14px;
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 600px) {
+    .topbar .container, .footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .quiz-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    button, .btn, input[type="submit"] {
+        width: 100%;
+    }
+}

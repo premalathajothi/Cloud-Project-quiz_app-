@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Result — {{ quiz.title }}</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1><a href="{{ url_for('home') }}">Digital Quiz App</a></h1>
+      <nav>
+        <a href="{{ url_for('home') }}">Home</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="card">
+      <h2>Result — {{ quiz.title }}</h2>
+      <p><strong>Score:</strong> {{ score }} / {{ total }} &nbsp; (<strong>{{ '%.2f'|format(percent) }}%</strong>)</p>
+
+      <h3>Details</h3>
+      <ol>
+        {% for d in details %}
+          <li class="result-item">
+            <div class="qtext">{{ d.question }}</div>
+            <div>Selected: {{ d.selected or 'No answer' }} — Correct: {{ d.correct }}
+              {% if d.is_correct %}<span class="correct">✅</span>{% else %}<span class="wrong">❌</span>{% endif %}
+            </div>
+            <div class="options">
+              <small>A. {{ d.options.A }} | B. {{ d.options.B }} | C. {{ d.options.C }} | D. {{ d.options.D }}</small>
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+
+      <a class="btn" href="{{ url_for('home') }}">Back to home</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© Digital Quiz App</small>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

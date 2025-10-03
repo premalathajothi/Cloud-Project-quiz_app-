@@ -1,0 +1,19 @@
+/* Teacher Upload */
+.teacher-form h2 {
+    color: #0078d7;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.teacher-form label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: #444;
+}
+
+.teacher-form textarea {
+    min-height: 80px;
+    resize: vertical;
+    background: #f9f9f9;
+}

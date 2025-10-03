@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Available Quizzes</h2>
+<ul>
+{% for q in quizzes %}
+<li><a href="{{ url_for('quiz_view', quiz_id=q.id) }}">{{ q.title }}</a> — {{ q.questions|length }} questions</li>
+{% else %}
+<li>No quizzes yet. Teachers can <a href="{{ url_for('teacher_home') }}">upload</a> one.</li>
+{% endfor %}
+</ul>
+{% endblock %}
